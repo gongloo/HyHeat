@@ -25,7 +25,7 @@ esphome:
   comment: "Hydronic heating controller for RVs"
   project:
     name: "gongloo.${name}"
-    version: "2.4.0"
+    version: "2.4.1"
   min_version: 2026.10.0
   on_boot:
     - priority: 800.0
@@ -160,6 +160,8 @@ sensor:
     name: "Heater Loop Temperature"
     id: heater_temp
     unit_of_measurement: "°C"
+    device_class: "temperature"
+    state_class: "measurement"
     web_server:
       sorting_group_id: "environment"
     lambda: |-
